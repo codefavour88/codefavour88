@@ -10,8 +10,8 @@ Hi, I'm Christopher Favour
 -Python, HTML/CSS,Machine Learning
 
 ## Current Projects
-- [Project name](link) — short description
+I'm currently learning web development 
 
 ## How to Reach Me
 - Email: chrisfavourtt@gmail.com 
-Add my profile README
+
